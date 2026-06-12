@@ -1,0 +1,19 @@
+# Secrets — Google OAuth credentials, never commit
+token.json
+credentials.json
+credentials.json.bak
+*.json.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# IDE / local tooling
+.idea/
+.claude/settings.local.json
+
+# Local data
+data/
